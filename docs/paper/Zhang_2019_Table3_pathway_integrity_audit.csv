@@ -1,0 +1,22 @@
+pathway_id,paper_regulation,paper_count,paper_p_value,pathway_name,paper_genes,listed_gene_count,absent_from_Table1,opposite_to_Table1,matches_Table1_direction,has_membership_or_direction_issue,reported_count_matches_list
+R-HSA-8935964,Up,2,.001736,RUNX1 regulates expression of components of tight junctions,CLDN5; CLDN15,2,CLDN15,,CLDN5,True,True
+R-HSA-3000157,Up,3,.00175,Laminin interactions,LAMA4; ITGA7; NID2,3,,,LAMA4; ITGA7; NID2,False,True
+R-HSA-427975,Up,2,.002186,Proton/oligopeptide cotransporters,SLC15A2; SLC15A3,2,,SLC15A2,SLC15A3,True,True
+R-HSA-75035,Down,2,.005896,Chk1/Chk2(Cds1) mediated inactivation of Cyclin B:Cdk1 complex,CDS1; SFN,2,,,CDS1; SFN,False,True
+R-HSA-2142700,Down,2,.012257,Synthesis of Lipoxins (LX),HPGD; LTC4S,2,,LTC4S,HPGD,True,True
+R-HSA-1474244,Up,7,.012574,Extracellular matrix organization,MME; LAMA4; ICAM2; ITGA7; ITGB8; LTBP2; NID2,7,,MME; ITGB8,LAMA4; ICAM2; ITGA7; LTBP2; NID2,True,True
+R-HSA-1482922,Up,3,.015599,Acyl chain remodeling of PI,PLA2G5; PLA2G4C; PLA2G2A,3,PLA2G4C; PLA2G2A,,PLA2G5,True,True
+R-HSA-2022377,Up,2,.01679,Metabolism of Angiotensinogen to Angiotensins,CPA3; MME,2,,MME,CPA3,True,True
+R-HSA-1482925,Up,4,.01679,Acyl chain remodeling of PG,PLA2R1; PLA2G5; PLA2G4C; PLA2G2A,4,PLA2R1; PLA2G4C; PLA2G2A,,PLA2G5,True,True
+R-HSA-5621575,Down,2,.020585,CD209 (DC-SIGN) signaling,RPS6KA5; ICAM2,2,,ICAM2,RPS6KA5,True,True
+R-HSA-1482801,Down,4,.023296,Acyl chain remodeling of PS,PLA2R1; PLA2G5; PLA2G4C; PLA2G2A,4,PLA2R1; PLA2G4C; PLA2G2A,PLA2G5,,True,True
+R-HSA-216083,Down,4,.028601,Integrin cell surface interactions,ICAM2; ITGA7; ITGB8; EPCAM,4,,ICAM2; ITGA7,ITGB8; EPCAM,True,True
+R-HSA-2129379,Down,2,.033839,Molecules associated with elastic fibers,ITGB8; LTBP2,2,,LTBP2,ITGB8,True,True
+R-HSA-446728,Up,3,.034754,Cell junction organization,CLDN5; VE-CADHERIN; LIMS2,3,,,CLDN5; VE-CADHERIN; LIMS2,False,True
+R-HSA-445355,Up,2,.035472,Smooth Muscle Contraction,ACTA2; MYH11,2,,,ACTA2; MYH11,False,True
+R-HSA-1482788,Up,4,.037135,Acyl chain remodeling of PC,PLA2R1; PLA2G5; PLA2G4C; PLA2G2A,4,PLA2R1; PLA2G4C; PLA2G2A,,PLA2G5,True,True
+R-HSA-1482839,Up,4,.040549,Acyl chain remodeling of PE,PLA2R1; PLA2G5; PLA2G4C; PLA2G2A,4,PLA2R1; PLA2G4C; PLA2G2A,,PLA2G5,True,True
+R-HSA-1566948,Down,2,.047714,Elastic fiber formation,ITGB8; LTBP2,2,,LTBP2,ITGB8,True,True
+hsa04614,Up,4,.008416,Renin-angiotensin system,AGTR1; MME; CPA3; AQP1,4,,MME,AGTR1; CPA3; AQP1,True,True
+hsa04514,Up,6,.010448,Cell adhesion molecules (CAMs),ITGB8; ICAM2; CLDN5; NFASC; VE-CADHERIN; TNS1,6,,ITGB8,ICAM2; CLDN5; NFASC; VE-CADHERIN; TNS1,True,True
+hsa05414,Up,4,.014146,Dilated cardiomyopathy,ITGB8; PLN; ITGA7; SGCA,4,,ITGB8,PLN; ITGA7; SGCA,True,True

@@ -1,0 +1,526 @@
+{
+  "plan": "analysis/GSE7305_MYH11_TARGETED_PLAN.md",
+  "analysis_scope": "post-selection exploratory; same ten GSE7305 patients as ACTA2",
+  "source_sha256": {
+    "GSE7305_series_matrix.txt.gz": "7dab7f8918ab0ac09f98ea2cba2f5baa378b0444537e957061a914306768cc90",
+    "GPL570-55999.txt": "ecbfa3a4ac145d06b2b42508a05d0c7123fbb4ab681d2b94d6e6330a9b69aa7f",
+    "hgnc_complete_set.txt": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91"
+  },
+  "patients": [
+    {
+      "id": "01-M",
+      "lesion_accession": "GSM175766",
+      "eutopic_accession": "GSM175776"
+    },
+    {
+      "id": "02-M",
+      "lesion_accession": "GSM175767",
+      "eutopic_accession": "GSM175777"
+    },
+    {
+      "id": "04-M",
+      "lesion_accession": "GSM175768",
+      "eutopic_accession": "GSM175778"
+    },
+    {
+      "id": "05-M",
+      "lesion_accession": "GSM175769",
+      "eutopic_accession": "GSM175779"
+    },
+    {
+      "id": "06-M",
+      "lesion_accession": "GSM175770",
+      "eutopic_accession": "GSM175780"
+    },
+    {
+      "id": "02-G",
+      "lesion_accession": "GSM175771",
+      "eutopic_accession": "GSM175781"
+    },
+    {
+      "id": "03-G",
+      "lesion_accession": "GSM175772",
+      "eutopic_accession": "GSM175782"
+    },
+    {
+      "id": "05-G",
+      "lesion_accession": "GSM175773",
+      "eutopic_accession": "GSM175783"
+    },
+    {
+      "id": "06-G",
+      "lesion_accession": "GSM175774",
+      "eutopic_accession": "GSM175784"
+    },
+    {
+      "id": "08-G",
+      "lesion_accession": "GSM175775",
+      "eutopic_accession": "GSM175785"
+    }
+  ],
+  "fixed_primary_probes": [
+    "1568760_at",
+    "201495_x_at",
+    "201496_x_at",
+    "201497_x_at",
+    "207961_x_at",
+    "228133_s_at",
+    "228134_at"
+  ],
+  "fixed_suffix_diagnostic_probes": [
+    "1568760_at",
+    "228134_at"
+  ],
+  "within_array_primary_median_probe_identity_frequency": {
+    "228133_s_at": 15,
+    "1568760_at": 4,
+    "201495_x_at": 1
+  },
+  "primary_unmodified_after_log2": {
+    "mean_paired_log2_difference": 2.06358472268233,
+    "median_paired_log2_difference": 1.8585494908941578,
+    "descriptive_ratio_2_power_mean_log2": 4.180236953515256,
+    "lesion_higher_pairs": 10,
+    "lesion_lower_pairs": 0,
+    "equal_pairs": 0,
+    "patient_paired_log2_differences": {
+      "01-M": 2.6999259885681077,
+      "02-M": 2.7940947125727815,
+      "04-M": 2.762497382739231,
+      "05-M": 1.7457939141738308,
+      "06-M": 1.9713050676144848,
+      "02-G": 1.7085396432749098,
+      "03-G": 1.597132081645702,
+      "05-G": 1.5473684597613815,
+      "06-G": 2.731892810167391,
+      "08-G": 1.0772971663054811
+    },
+    "exact_one_sided_P_exploratory": 0.0009765625,
+    "tail_sign_flips": 1,
+    "all_sign_flips": 1024
+  },
+  "sensitivity_array_median_centered": {
+    "mean_paired_log2_difference": 2.079673746665729,
+    "median_paired_log2_difference": 1.8558799718297005,
+    "descriptive_ratio_2_power_mean_log2": 4.227116127435163,
+    "lesion_higher_pairs": 10,
+    "lesion_lower_pairs": 0,
+    "equal_pairs": 0,
+    "patient_paired_log2_differences": {
+      "01-M": 2.7022779898308844,
+      "02-M": 2.817358483834555,
+      "04-M": 2.770015073198767,
+      "05-M": 1.7333320632357108,
+      "06-M": 1.9784278804236903,
+      "02-G": 1.7208638207994325,
+      "03-G": 1.6144376304385126,
+      "05-G": 1.5994778161556678,
+      "06-G": 2.7587433866066133,
+      "08-G": 1.1018033221334518
+    },
+    "exact_one_sided_P_exploratory": 0.0009765625,
+    "tail_sign_flips": 1,
+    "all_sign_flips": 1024
+  },
+  "two_standard_at_probes_diagnostic": {
+    "unmodified_after_log2": {
+      "mean_paired_log2_difference": 0.5456203858348017,
+      "median_paired_log2_difference": 0.5443899795188023,
+      "descriptive_ratio_2_power_mean_log2": 1.4596478851780712,
+      "lesion_higher_pairs": 10,
+      "lesion_lower_pairs": 0,
+      "equal_pairs": 0,
+      "patient_paired_log2_differences": {
+        "01-M": 1.0544008477515607,
+        "02-M": 1.2012606379222532,
+        "04-M": 0.6819872193113214,
+        "05-M": 0.32863134968261676,
+        "06-M": 0.5446715466376935,
+        "02-G": 0.01838948367818727,
+        "03-G": 0.2783557484311734,
+        "05-G": 0.5441084123999111,
+        "06-G": 0.7746473790048327,
+        "08-G": 0.02975123352846598
+      },
+      "exact_one_sided_P_exploratory": 0.0009765625,
+      "tail_sign_flips": 1,
+      "all_sign_flips": 1024
+    },
+    "array_median_centered": {
+      "mean_paired_log2_difference": 0.5617094098182003,
+      "median_paired_log2_difference": 0.5740060641205489,
+      "descriptive_ratio_2_power_mean_log2": 1.4760170737747953,
+      "lesion_higher_pairs": 10,
+      "lesion_lower_pairs": 0,
+      "equal_pairs": 0,
+      "patient_paired_log2_differences": {
+        "01-M": 1.0567528490143379,
+        "02-M": 1.2245244091840277,
+        "04-M": 0.6895049097708568,
+        "05-M": 0.3161694987444976,
+        "06-M": 0.5517943594468995,
+        "02-G": 0.03071366120271035,
+        "03-G": 0.29566129722398404,
+        "05-G": 0.5962177687941983,
+        "06-G": 0.8014979554440549,
+        "08-G": 0.0542573893564362
+      },
+      "exact_one_sided_P_exploratory": 0.0009765625,
+      "tail_sign_flips": 1,
+      "all_sign_flips": 1024
+    }
+  },
+  "each_probe": {
+    "1568760_at": {
+      "unmodified_after_log2": {
+        "mean_paired_log2_difference": 1.3298135957450765,
+        "median_paired_log2_difference": 1.3737916945843889,
+        "descriptive_ratio_2_power_mean_log2": 2.513701943733779,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 2.523318395401489,
+          "02-M": 2.560462567558308,
+          "04-M": 1.4970023022087995,
+          "05-M": 0.7329274976050151,
+          "06-M": 1.2873296139263664,
+          "02-G": 0.5273820927879402,
+          "03-G": 0.9116094653061779,
+          "05-G": 1.4602537752424114,
+          "06-G": 1.7285488311520414,
+          "08-G": 0.06930141626221609
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      },
+      "array_median_centered": {
+        "mean_paired_log2_difference": 1.345902619728475,
+        "median_paired_log2_difference": 1.3994862097019536,
+        "descriptive_ratio_2_power_mean_log2": 2.5418917980203894,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 2.5256703966642657,
+          "02-M": 2.5837263388200817,
+          "04-M": 1.5045199926683352,
+          "05-M": 0.720465646666895,
+          "06-M": 1.294452426735572,
+          "02-G": 0.5397062703124629,
+          "03-G": 0.9289150140989886,
+          "05-G": 1.5123631316366977,
+          "06-G": 1.7553994075912636,
+          "08-G": 0.09380757209018675
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      }
+    },
+    "201495_x_at": {
+      "unmodified_after_log2": {
+        "mean_paired_log2_difference": 1.7009990125370398,
+        "median_paired_log2_difference": 1.9817944229022313,
+        "descriptive_ratio_2_power_mean_log2": 3.2512601825881853,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 1.9944982756551282,
+          "02-M": 2.7595458069730165,
+          "04-M": 2.1128344857977295,
+          "05-M": 1.237518924599125,
+          "06-M": 1.994118216707153,
+          "02-G": 1.9694706290973096,
+          "03-G": 1.0110295718566178,
+          "05-G": 1.0854739249469763,
+          "06-G": 2.1987811647496818,
+          "08-G": 0.6467191249876576
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      },
+      "array_median_centered": {
+        "mean_paired_log2_difference": 1.7170880365204375,
+        "median_paired_log2_difference": 1.9893225417698686,
+        "descriptive_ratio_2_power_mean_log2": 3.2877213672658243,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 1.9968502769179048,
+          "02-M": 2.78280957823479,
+          "04-M": 2.1203521762572652,
+          "05-M": 1.225057073661005,
+          "06-M": 2.0012410295163585,
+          "02-G": 1.9817948066218323,
+          "03-G": 1.0283351206494284,
+          "05-G": 1.1375832813412625,
+          "06-G": 2.225631741188904,
+          "08-G": 0.6712252808156283
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      }
+    },
+    "201496_x_at": {
+      "unmodified_after_log2": {
+        "mean_paired_log2_difference": 3.769144860939843,
+        "median_paired_log2_difference": 3.8865769137772315,
+        "descriptive_ratio_2_power_mean_log2": 13.634074449231063,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 4.693404120343969,
+          "02-M": 4.985756073512908,
+          "04-M": 4.277912912430417,
+          "05-M": 2.9992866059239294,
+          "06-M": 4.100905951654248,
+          "02-G": 2.8794639276447658,
+          "03-G": 3.2956660901831194,
+          "05-G": 3.672247875900215,
+          "06-G": 4.465173157593651,
+          "08-G": 2.321631894211202
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      },
+      "array_median_centered": {
+        "mean_paired_log2_difference": 3.785233884923241,
+        "median_paired_log2_difference": 3.9161929983789774,
+        "descriptive_ratio_2_power_mean_log2": 13.786973472528047,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 4.695756121606745,
+          "02-M": 5.009019844774682,
+          "04-M": 4.285430602889953,
+          "05-M": 2.9868247549858093,
+          "06-M": 4.108028764463453,
+          "02-G": 2.8917881051692884,
+          "03-G": 3.31297163897593,
+          "05-G": 3.7243572322945013,
+          "06-G": 4.492023734032873,
+          "08-G": 2.3461380500391726
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      }
+    },
+    "201497_x_at": {
+      "unmodified_after_log2": {
+        "mean_paired_log2_difference": 3.7207175641950814,
+        "median_paired_log2_difference": 3.576351393298482,
+        "descriptive_ratio_2_power_mean_log2": 13.18401207806005,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 5.226649948382485,
+          "02-M": 4.97730315476519,
+          "04-M": 4.503502736236486,
+          "05-M": 2.431022297493275,
+          "06-M": 3.186339867973456,
+          "02-G": 2.4712475858989293,
+          "03-G": 3.1581572498599337,
+          "05-G": 3.966362918623508,
+          "06-G": 4.2760108108640456,
+          "08-G": 3.0105790718535026
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      },
+      "array_median_centered": {
+        "mean_paired_log2_difference": 3.7368065881784793,
+        "median_paired_log2_difference": 3.605967477900228,
+        "descriptive_ratio_2_power_mean_log2": 13.331863886950876,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 5.229001949645261,
+          "02-M": 5.000566926026964,
+          "04-M": 4.511020426696022,
+          "05-M": 2.418560446555155,
+          "06-M": 3.1934626807826616,
+          "02-G": 2.483571763423452,
+          "03-G": 3.1754627986527444,
+          "05-G": 4.018472275017794,
+          "06-G": 4.302861387303268,
+          "08-G": 3.0350852276814733
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      }
+    },
+    "207961_x_at": {
+      "unmodified_after_log2": {
+        "mean_paired_log2_difference": 3.073105907333947,
+        "median_paired_log2_difference": 3.024683257811683,
+        "descriptive_ratio_2_power_mean_log2": 8.41583201188074,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 4.040403548914647,
+          "02-M": 4.180653272725887,
+          "04-M": 4.267988200685073,
+          "05-M": 2.33184462604771,
+          "06-M": 2.893325308987168,
+          "02-G": 2.4146371315233157,
+          "03-G": 2.419174045770209,
+          "05-G": 3.156041206636198,
+          "06-G": 3.641458897274254,
+          "08-G": 1.385532834775006
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      },
+      "array_median_centered": {
+        "mean_paired_log2_difference": 3.0891949313173455,
+        "median_paired_log2_difference": 3.054299342413429,
+        "descriptive_ratio_2_power_mean_log2": 8.510211171950578,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 4.042755550177423,
+          "02-M": 4.20391704398766,
+          "04-M": 4.275505891144609,
+          "05-M": 2.31938277510959,
+          "06-M": 2.900448121796374,
+          "02-G": 2.4269613090478384,
+          "03-G": 2.4364795945630195,
+          "05-G": 3.2081505630304843,
+          "06-G": 3.6683094737134763,
+          "08-G": 1.4100389906029767
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      }
+    },
+    "228133_s_at": {
+      "unmodified_after_log2": {
+        "mean_paired_log2_difference": 2.2143660759401396,
+        "median_paired_log2_difference": 1.8945466554770016,
+        "descriptive_ratio_2_power_mean_log2": 4.640776040055947,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 2.6999259885681077,
+          "02-M": 3.164717653260541,
+          "04-M": 3.246992823534577,
+          "05-M": 1.7457939141738308,
+          "06-M": 1.9713050676144848,
+          "02-G": 1.7085396432749098,
+          "03-G": 1.8177882433395185,
+          "05-G": 1.5874741366341514,
+          "06-G": 2.731892810167391,
+          "08-G": 1.4692304788338824
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      },
+      "array_median_centered": {
+        "mean_paired_log2_difference": 2.230455099923538,
+        "median_paired_log2_difference": 1.9067608362780097,
+        "descriptive_ratio_2_power_mean_log2": 4.692819919272451,
+        "lesion_higher_pairs": 10,
+        "lesion_lower_pairs": 0,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": 2.7022779898308844,
+          "02-M": 3.187981424522315,
+          "04-M": 3.254510513994113,
+          "05-M": 1.7333320632357108,
+          "06-M": 1.9784278804236903,
+          "02-G": 1.7208638207994325,
+          "03-G": 1.8350937921323291,
+          "05-G": 1.6395834930284376,
+          "06-G": 2.7587433866066133,
+          "08-G": 1.493736634661853
+        },
+        "exact_one_sided_P_exploratory": 0.0009765625,
+        "tail_sign_flips": 1,
+        "all_sign_flips": 1024
+      }
+    },
+    "228134_at": {
+      "unmodified_after_log2": {
+        "mean_paired_log2_difference": -0.23857282407547267,
+        "median_paired_log2_difference": -0.18862029689667725,
+        "descriptive_ratio_2_power_mean_log2": 0.8475833636585123,
+        "lesion_higher_pairs": 0,
+        "lesion_lower_pairs": 10,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": -0.4145166998983667,
+          "02-M": -0.1579412917137999,
+          "04-M": -0.13302786358615748,
+          "05-M": -0.07566479823977978,
+          "06-M": -0.19798652065097855,
+          "02-G": -0.4906031254315648,
+          "03-G": -0.35489796844383115,
+          "05-G": -0.37203695044258733,
+          "06-G": -0.17925407314237596,
+          "08-G": -0.009798949205285012
+        },
+        "exact_one_sided_P_exploratory": 1.0,
+        "tail_sign_flips": 1024,
+        "all_sign_flips": 1024
+      },
+      "array_median_centered": {
+        "mean_paired_log2_difference": -0.22248380009207427,
+        "median_paired_log2_difference": -0.17163360227246338,
+        "descriptive_ratio_2_power_mean_log2": 0.8570885683534646,
+        "lesion_higher_pairs": 1,
+        "lesion_lower_pairs": 9,
+        "equal_pairs": 0,
+        "patient_paired_log2_differences": {
+          "01-M": -0.41216469863559,
+          "02-M": -0.1346775204520263,
+          "04-M": -0.12551017312662172,
+          "05-M": -0.08812664917789981,
+          "06-M": -0.19086370784177298,
+          "02-G": -0.4782789479070422,
+          "03-G": -0.3375924196510205,
+          "05-G": -0.31992759404830107,
+          "06-G": -0.15240349670315378,
+          "08-G": 0.014707206622685653
+        },
+        "exact_one_sided_P_exploratory": 0.9990234375,
+        "tail_sign_flips": 1023,
+        "all_sign_flips": 1024
+      }
+    }
+  },
+  "same_patient_acta2_comparison_descriptive": {
+    "prior_ACTA2_primary_paired_log2": {
+      "01-M": 2.3340693710837233,
+      "02-M": 0.7859407231936455,
+      "04-M": 2.194175930462258,
+      "05-M": 1.5677133287401483,
+      "06-M": 1.5587206106066027,
+      "02-G": 0.736804604404667,
+      "03-G": 2.219811416054463,
+      "05-G": 2.364446055574704,
+      "06-G": 2.898502345126878,
+      "08-G": 2.068774124824884
+    },
+    "both_genes_higher_pairs": 10
+  }
+}
