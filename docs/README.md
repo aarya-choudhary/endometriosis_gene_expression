@@ -111,11 +111,4 @@ If the extracted folder is on Drive instead, change `%cd` to its actual path. Ch
 
 **Conclusion.** The strongest independently specified individual result is increased **bulk ACTA2 RNA** in paired ovarian lesions, observed across two separate patient cohorts. Our nine-gene group did not pass its planned validation, and no GO/Reactome term survived study-wide correction. ACTA2's increase does not establish which cells produce the signal, whether the mechanism is fibrosis, or that ACTA2 drives lesion growth. MYH11 remains a secondary, probe-sensitive tissue observation.
 
-## Files to cite and practical checks
-
-- **Paper and comparison audit:** `docs/paper/Analysis of key candidate genes and pathways of endometriosis pathophysiology by a genomics-bioinformatics approach.pdf`, `docs/paper/ENDOMETRIOSIS_PAPER_REPRODUCIBILITY_LEDGER.md`.
-- **Frozen plans and detailed results:** `docs/analysis/plans/`, `docs/analysis/findings/`, and `docs/report/Endometriosis_Full_Research_Analysis_Report.docx`.
-- **Source and code:** `upload/` holds processed GEO data, platform annotations, HGNC and original saved overlaps; `analysis/` holds both languages' code and the reanalysis products. The notebook has 42 cells and includes checks that stop on missing inputs or unexpected results.
-- **GitHub file size:** the included GPL570 platform annotation is about **76 MB**, below GitHub's 100 MB single-file limit but above its recommended 50 MB. Consider Git LFS when publishing the repository; keep the actual file bytes available because some scripts check input hashes.
-
 If a check fails, confirm that the archive was extracted without a second nested project folder, that the working directory contains `upload/`, and that the bundled source bytes were not changed. Review the error before modifying input files or statistical thresholds. The documented R run and notebook establish **our reanalysis**, with different explicit choices where the 2019 paper does not provide enough information for exact computational replication.
