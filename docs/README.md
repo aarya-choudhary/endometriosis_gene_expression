@@ -111,4 +111,6 @@ If the extracted folder is on Drive instead, change `%cd` to its actual path. Ch
 
 **Conclusion.** The strongest independently specified individual result is increased **bulk ACTA2 RNA** in paired ovarian lesions, observed across two separate patient cohorts. Our nine-gene group did not pass its planned validation, and no GO/Reactome term survived study-wide correction. ACTA2's increase does not establish which cells produce the signal, whether the mechanism is fibrosis, or that ACTA2 drives lesion growth. MYH11 remains a secondary, probe-sensitive tissue observation.
 
+## PS
+
 If a check fails, confirm that the archive was extracted without a second nested project folder, that the working directory contains `upload/`, and that the bundled source bytes were not changed. Review the error before modifying input files or statistical thresholds. The documented R run and notebook establish **our reanalysis**, with different explicit choices where the 2019 paper does not provide enough information for exact computational replication.
